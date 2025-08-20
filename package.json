@@ -1,0 +1,25 @@
+{
+  "name": "g2sentry-partner-sample",
+  "version": "1.0.0",
+  "description": "The sample G2 Sentry partner app",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/g2sentryinc/g2sentry-partner-sample.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/g2sentryinc/g2sentry-partner-sample/issues"
+  },
+  "homepage": "https://github.com/g2sentryinc/g2sentry-partner-sample#readme",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  }
+}
